@@ -1,0 +1,288 @@
+{
+  "source": "Full PDF (Lives of the twelve caesars).pdf",
+  "total_pages": 355,
+  "total_files": 16,
+  "total_chars": 1369879,
+  "total_semantic_chunks": 0,
+  "chunking_strategy": "structure-aware hierarchical (one file per Life)",
+  "chunker": "unstructured.io chunk_by_title (open-source)",
+  "files": [
+    {
+      "slug": "00_front_matter",
+      "title": "Front Matter & Preface",
+      "pages": [
+        1,
+        2
+      ],
+      "chars": 2981,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "front_matter",
+        "author": "Suetonius",
+        "translator": "Alexander Thomson, M.D., revised by T. Forester",
+        "description": "Title page, preface, table of contents."
+      }
+    },
+    {
+      "slug": "01_julius_caesar",
+      "title": "Julius Caesar",
+      "pages": [
+        3,
+        38
+      ],
+      "chars": 147587,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Julius Caesar",
+        "latin_name": "Caius Julius Caesar",
+        "reign": "49\u201344 BC (Dictator)",
+        "era": "Late Roman Republic",
+        "order": 1
+      }
+    },
+    {
+      "slug": "02_augustus",
+      "title": "Augustus",
+      "pages": [
+        39,
+        102
+      ],
+      "chars": 257026,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Augustus",
+        "latin_name": "Divus Octavius Caesar Augustus",
+        "reign": "27 BC \u2013 14 AD",
+        "era": "Julio-Claudian Dynasty",
+        "order": 2
+      }
+    },
+    {
+      "slug": "03_tiberius",
+      "title": "Tiberius",
+      "pages": [
+        103,
+        133
+      ],
+      "chars": 128220,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Tiberius",
+        "latin_name": "Tiberius Nero Caesar",
+        "reign": "14\u201337 AD",
+        "era": "Julio-Claudian Dynasty",
+        "order": 3
+      }
+    },
+    {
+      "slug": "04_caligula",
+      "title": "Caligula",
+      "pages": [
+        134,
+        154
+      ],
+      "chars": 87481,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Caligula",
+        "latin_name": "Caius Caesar Caligula",
+        "reign": "37\u201341 AD",
+        "era": "Julio-Claudian Dynasty",
+        "order": 4
+      }
+    },
+    {
+      "slug": "05_claudius",
+      "title": "Claudius",
+      "pages": [
+        155,
+        174
+      ],
+      "chars": 83604,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Claudius",
+        "latin_name": "Tiberius Claudius Drusus Caesar",
+        "reign": "41\u201354 AD",
+        "era": "Julio-Claudian Dynasty",
+        "order": 5
+      }
+    },
+    {
+      "slug": "06_nero",
+      "title": "Nero",
+      "pages": [
+        175,
+        207
+      ],
+      "chars": 136002,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Nero",
+        "latin_name": "Nero Claudius Caesar",
+        "reign": "54\u201368 AD",
+        "era": "Julio-Claudian Dynasty",
+        "order": 6
+      }
+    },
+    {
+      "slug": "07_galba",
+      "title": "Galba",
+      "pages": [
+        208,
+        215
+      ],
+      "chars": 32934,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Galba",
+        "latin_name": "Sergius Sulpicius Galba",
+        "reign": "68\u201369 AD",
+        "era": "Year of the Four Emperors",
+        "order": 7
+      }
+    },
+    {
+      "slug": "08_otho",
+      "title": "Otho",
+      "pages": [
+        216,
+        220
+      ],
+      "chars": 20537,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Otho",
+        "latin_name": "Marcus Salvius Otho",
+        "reign": "69 AD",
+        "era": "Year of the Four Emperors",
+        "order": 8
+      }
+    },
+    {
+      "slug": "09_vitellius",
+      "title": "Vitellius",
+      "pages": [
+        221,
+        237
+      ],
+      "chars": 69763,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Vitellius",
+        "latin_name": "Aulus Vitellius",
+        "reign": "69 AD",
+        "era": "Year of the Four Emperors",
+        "order": 9
+      }
+    },
+    {
+      "slug": "10_vespasian",
+      "title": "Vespasian",
+      "pages": [
+        238,
+        242
+      ],
+      "chars": 20735,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Vespasian",
+        "latin_name": "Titus Flavius Vespasianus Augustus",
+        "reign": "69\u201379 AD",
+        "era": "Flavian Dynasty",
+        "order": 10,
+        "note": "Chapter ends at the asterisk break on p.242."
+      }
+    },
+    {
+      "slug": "11_titus",
+      "title": "Titus",
+      "pages": [
+        242,
+        244
+      ],
+      "chars": 12726,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Titus",
+        "latin_name": "Titus Flavius Vespasianus (the younger)",
+        "reign": "79\u201381 AD",
+        "era": "Flavian Dynasty",
+        "order": 11,
+        "note": "Forester's edition includes a digression on Pliny the Elder, who died in the eruption of Vesuvius during Titus's reign."
+      }
+    },
+    {
+      "slug": "12_domitian",
+      "title": "Domitian",
+      "pages": [
+        245,
+        254
+      ],
+      "chars": 41421,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "biography",
+        "caesar": "Domitian",
+        "latin_name": "Titus Flavius Domitianus",
+        "reign": "81\u201396 AD",
+        "era": "Flavian Dynasty",
+        "order": 12
+      }
+    },
+    {
+      "slug": "13_lives_of_grammarians_rhetoricians_poets",
+      "title": "Lives of Grammarians, Rhetoricians, and Poets",
+      "pages": [
+        255,
+        277
+      ],
+      "chars": 85949,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "supplement",
+        "title": "Lives of Grammarians, Rhetoricians, and Poets",
+        "description": "Suetonius's appended biographical sketches: Terence, Juvenal, Persius, Horace, Pliny, and others."
+      }
+    },
+    {
+      "slug": "14_footnotes",
+      "title": "Footnotes",
+      "pages": [
+        278,
+        318
+      ],
+      "chars": 123862,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "apparatus",
+        "description": "Translator's footnotes \u2014 citations and historical context for the Caesars."
+      }
+    },
+    {
+      "slug": "15_index",
+      "title": "Index",
+      "pages": [
+        319,
+        355
+      ],
+      "chars": 119051,
+      "chunks_detected": -1,
+      "metadata": {
+        "type": "apparatus",
+        "description": "Alphabetical index of names, places, and topics."
+      }
+    }
+  ]
+}

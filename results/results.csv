@@ -1,0 +1,12 @@
+question,correct_answer,chunked_answer,unchunked_answer,chunked_score,unchunked_score
+How many Epistles of Seneca are there?,124,"There are one hundred and twenty-four Epistles of Seneca, all of which are written on moral subjects","There are one hundred and twenty-four Epistles of Seneca, all of which are written on moral subjects",1,1
+What color dress were married women not allowed to wear?,Purple,"Nero forbade anyone from using the colors of amethyst and Tyrian purple","The provided sources do not contain any information specifying a color of dress that married women were not allowed to wear.",1,0
+What were the two uncommon scenes presented by the death of Augustus?,Cruelty and horror,"The death of Augustus presented uncommon scenes of cruelty and horror","The provided sources do not mention 'two uncommon scenes' occurring at the death of Augustus.",1,0
+Julia Agrippina was the daughter of who?,Germanicus,"Julia Agrippina was the daughter of Germanicus and the elder Agrippina","Julia Agrippina was the daughter of Germanicus",1,1
+What region of the city was Domitian born in?,sixth,"Domitian was born in the sixth region of the city","Domitian was born in the sixth region of the city, at the Pomegranate, in a house which he later converted into a temple of the Flavian family",1,1
+What month and day was Aulus Persius Flaccus born?,December 4th,"Aulus Persius Flaccus was born on the day before the Nones of December, which corresponds to the 4th of December","Aulus Persius Flaccus was born on the day before the Nones of December (December 4th)",1,1
+What rank was Plinius Secundus?,Knight,"Plinius Secundus held the rank of a Roman knight","Plinius Secundus served in the wars in the rank of a knight, and also held the high functions of a procurator",1,1
+How was Horace's bodily stature described by himself?,Short and fat,"Horace described himself in his Satires as being short and fat","Horace described himself in his Satires as being short and fat",1,1
+Was the supper of the twelve gods public?,It was private,"No, the 'Supper of the Twelve Gods' was a private entertainment given by Augustus","No, the 'Supper of the Twelve Gods' was a private entertainment hosted by Augustus",1,1
+How many times did Quintus Catulus dream about Jupiter?,twice,"Quintus Catulus dreamt about Jupiter for two nights successively, following his dedication of the Capitol","Quintus Catulus dreamed about Jupiter for two nights successively following his dedication of the Capitol",1,1
+TOTAL,,,,10,8
