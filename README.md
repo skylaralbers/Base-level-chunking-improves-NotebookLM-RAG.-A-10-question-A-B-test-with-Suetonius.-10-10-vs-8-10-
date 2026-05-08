@@ -136,11 +136,7 @@ The chunker script was **built with Claude (Anthropic) using a simple pypdf-base
 
 **Tooling actually used:** [`pypdf`](https://pypi.org/project/pypdf/) for text extraction; Python's standard `re` module for section detection and noise cleanup; ~200 lines of custom Python in [`chunker.py`](chunker.py).
 
-**Considered but not used:**
 
-- **[LlamaParse](https://www.llamaindex.ai/) / LlamaCloud** — tried via the web UI as a sanity check; not used in the final pipeline because the chapter boundaries were obvious from the printed table of contents and didn't need AI parsing.
-- **[Unstructured.io](https://unstructured.io/)** — its `chunk_by_title` does conceptually the same thing as `chunker.py`. Skipped due to install footprint; would be a clean swap-in for a more general project.
-- **[Reducto](https://reducto.ai/) / [Chunkr](https://chunkr.ai/) / [Docling](https://github.com/DS4SD/docling)** — layout-aware parsers built for tax forms, financial filings, and scientific papers with complex tables. Overkill for a clean digitally-typeset prose book.
 
 ---
 
